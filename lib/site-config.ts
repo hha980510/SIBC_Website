@@ -22,6 +22,11 @@ export const siteConfig = {
     email: "sibc.jbch@gmail.com",
   },
 
+  social: {
+    youtube: "https://www.youtube.com/@jbch.org1/videos",
+    instagram: "https://www.instagram.com/sibc.jbch/",
+  },
+
   services: [
     {
       name: "Sunday Service",

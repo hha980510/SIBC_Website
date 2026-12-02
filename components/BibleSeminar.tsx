@@ -207,7 +207,7 @@ export default function BibleSeminar() {
                       {status === "loading" && (
                         <Loader2 className="w-4 h-4 animate-spin" />
                       )}
-                      Submit RSVP
+                      Submit
                     </button>
                   </div>
                 </form>

@@ -3,7 +3,8 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, CalendarDays } from "lucide-react";
+import { YoutubeIcon, InstagramIcon } from "./icons/Social";
 import { siteConfig } from "@/lib/site-config";
 import { useIsCoarsePointer } from "@/hooks/useIsCoarsePointer";
 
@@ -58,6 +59,24 @@ export default function Hero() {
           {siteConfig.orgName}
         </motion.p>
 
+        <motion.a
+          href="#seminar"
+          onClick={(e) => {
+            e.preventDefault();
+            document.querySelector("#seminar")?.scrollIntoView({ behavior: "smooth" });
+          }}
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+          className="mb-6 inline-flex flex-wrap items-center justify-center gap-2 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-sm ring-1 ring-white/30 text-white text-xs sm:text-sm font-medium px-4 py-2 transition-all duration-300"
+        >
+          <CalendarDays className="w-4 h-4 text-gold-400 shrink-0" />
+          <span>
+            Upcoming: {siteConfig.seminar.title} &middot; {siteConfig.seminar.dateLabel}
+          </span>
+          <span className="text-gold-400 font-semibold">Learn More &rarr;</span>
+        </motion.a>
+
         <motion.div
           style={markStyle}
           initial={{ opacity: 0, scale: 0.85 }}
@@ -108,7 +127,7 @@ export default function Hero() {
               }}
               className="rounded-full bg-gold-500 hover:bg-gold-600 text-navy-950 font-semibold px-7 py-3.5 text-sm tracking-wide shadow-[0_14px_40px_-10px_rgba(201,162,39,0.8)] transition-all duration-300 hover:-translate-y-0.5"
             >
-              RSVP for Bible Seminar
+              Bible Study
             </a>
             <a
               href="#about"
@@ -119,6 +138,32 @@ export default function Hero() {
               className="rounded-full border border-white/50 text-white font-medium px-7 py-3.5 text-sm tracking-wide hover:bg-white/10 transition-all duration-300"
             >
               About Us
+            </a>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.85, ease: [0.22, 1, 0.36, 1] }}
+            className="mt-6 flex items-center justify-center gap-4"
+          >
+            <a
+              href={siteConfig.social.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+              className="w-10 h-10 rounded-full border border-white/40 text-white flex items-center justify-center hover:bg-white/10 transition-all duration-300"
+            >
+              <YoutubeIcon className="w-4 h-4" />
+            </a>
+            <a
+              href={siteConfig.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className="w-10 h-10 rounded-full border border-white/40 text-white flex items-center justify-center hover:bg-white/10 transition-all duration-300"
+            >
+              <InstagramIcon className="w-4 h-4" />
             </a>
           </motion.div>
         </motion.div>

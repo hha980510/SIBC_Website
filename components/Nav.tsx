@@ -8,8 +8,9 @@ import { siteConfig } from "@/lib/site-config";
 
 const links = [
   { href: "#about", label: "About" },
-  { href: "#worship", label: "Worship" },
+  { href: "#worship", label: "Schedule" },
   { href: "#ministries", label: "Ministries" },
+  { href: "#seminar", label: "Bible Study" },
   { href: "#location", label: "Location" },
 ];
 
@@ -91,11 +92,11 @@ export default function Nav() {
             </a>
           ))}
           <a
-            href="#seminar"
-            onClick={(e) => handleClick(e, "#seminar")}
+            href="#contact"
+            onClick={(e) => handleClick(e, "#contact")}
             className="rounded-full bg-gold-500 hover:bg-gold-600 text-navy-950 text-[13px] font-semibold px-5 py-2.5 tracking-wide transition-all duration-300 shadow-[0_8px_24px_-8px_rgba(201,162,39,0.7)] hover:shadow-[0_10px_30px_-6px_rgba(201,162,39,0.85)] hover:-translate-y-0.5"
           >
-            Seminar RSVP
+            Contact Us
           </a>
         </div>
 
@@ -131,11 +132,11 @@ export default function Nav() {
                 </a>
               ))}
               <a
-                href="#seminar"
-                onClick={(e) => handleClick(e, "#seminar")}
+                href="#contact"
+                onClick={(e) => handleClick(e, "#contact")}
                 className="mt-3 text-center rounded-full bg-gold-500 text-navy-950 font-semibold px-5 py-3"
               >
-                Seminar RSVP
+                Contact Us
               </a>
             </div>
           </motion.div>

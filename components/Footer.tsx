@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { MapPin, Mail, Phone } from "lucide-react";
+import { YoutubeIcon, InstagramIcon } from "./icons/Social";
 import { siteConfig } from "@/lib/site-config";
 
 export default function Footer() {
@@ -31,6 +32,26 @@ export default function Footer() {
             <p className="mt-6 text-ocean-100/60 text-sm leading-relaxed max-w-xs">
               {siteConfig.tagline}
             </p>
+            <div className="mt-6 flex items-center gap-3">
+              <a
+                href={siteConfig.social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="w-9 h-9 rounded-full ring-1 ring-white/15 flex items-center justify-center text-ocean-100/70 hover:text-white hover:ring-white/40 transition-all duration-300"
+              >
+                <YoutubeIcon className="w-4 h-4" />
+              </a>
+              <a
+                href={siteConfig.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="w-9 h-9 rounded-full ring-1 ring-white/15 flex items-center justify-center text-ocean-100/70 hover:text-white hover:ring-white/40 transition-all duration-300"
+              >
+                <InstagramIcon className="w-4 h-4" />
+              </a>
+            </div>
           </div>
 
           <div>
@@ -63,9 +84,9 @@ export default function Footer() {
             </p>
             <ul className="mt-5 space-y-3 text-sm text-ocean-100/75">
               <li><a href="#about" className="hover:text-white transition-colors">About</a></li>
-              <li><a href="#worship" className="hover:text-white transition-colors">Worship</a></li>
+              <li><a href="#worship" className="hover:text-white transition-colors">Schedule</a></li>
               <li><a href="#ministries" className="hover:text-white transition-colors">Ministries</a></li>
-              <li><a href="#seminar" className="hover:text-white transition-colors">Seminar RSVP</a></li>
+              <li><a href="#seminar" className="hover:text-white transition-colors">Bible Study</a></li>
               <li><a href="#location" className="hover:text-white transition-colors">Location</a></li>
             </ul>
           </div>
